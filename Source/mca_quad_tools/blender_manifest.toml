@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "mcaquadtools"
+version = "0.5.0"
+name = "McA Quad Tools"
+tagline = "Tools for drawing simple quad polygons"
+maintainer = "McArcher"
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+website = "https://github.com/neverwinter-nights/Quad-Tools"
+tags = ["Modeling", "Mesh"]
