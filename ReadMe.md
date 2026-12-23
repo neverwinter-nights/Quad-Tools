@@ -23,13 +23,13 @@ edge is possible, it shows a red circle; otherwise it shows a big green or cyan
 dot depending on the underlying  surface. The tool supports big meshes with up 
 to 1 million polygons in them; greater sizes are not guaranteed to work well.
 
-2. The `Grid Fill` tool works in two steps: select the first chain of edges, 
-then press `Enter`, then do the same with a second chain of edges. The tool has 
-a fill mode named `Gmsh-Blossom`; it is only available when `gmsh` library is 
-installed into the `Blender` editor. Instructions about installation of `gmsh` 
+2. The `Grid Fill` tool works in two steps: select the first chain of edges,
+   then press `Enter`, then do the same with a second chain of edges. The tool has
+   a fill mode named `Gmsh-Blossom`; it is only available when `gmsh` library is
+   installed into the `Blender` editor. Instructions about installation of `gmsh` 
 library into `Blender` 5 editor is available on 
-[this page](How to install Gmsh in Blender 5.md). The tool is able to work 
-without third-party libraries.
+[this page](How%20to%20install%20Gmsh%20in%20Blender%205.md). The tool is able to work
+   without third-party libraries.
 
 3. Edge selection is done with a left mouse button (LMB) click. De-selection 
 is made with an Alt+LMB click and is only possible on chain's ends.
