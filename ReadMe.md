@@ -35,7 +35,7 @@ library into `Blender` 5 editor is available on
 is made with an Alt+LMB click and is only possible on chain's ends.
 
 4. Slide and Relax actions are wise enough to ignore edges marked as Sharp, 
-Seam and those edges which are at located at the mesh's end (edge). 
+Seam and those edges which are located at the mesh's end (edge). 
 
 5. Relaxation & Smoothing are very basic tools for simple cases.
 
